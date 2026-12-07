@@ -1,0 +1,42 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# environment & credentials (NEVER commit)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.cert
+credentials*.json
+
+# personal fitness exports & private media (NEVER commit)
+*backup*.json
+myownfitness-local-backup.json
+/uploads/
+/private-media/
+*.db
+*.sqlite
+*.sqlite3
+
+# misc & debug
+.DS_Store
+Thumbs.db
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
